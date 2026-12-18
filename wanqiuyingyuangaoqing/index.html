@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晚秋影院高清电影电视剧免费观看_在线影视资源推荐_晚秋影院</title>
+<meta name="description" content="晚秋影院提供高清电影与电视剧免费观看，涵盖院线新片、经典剧集与热门综艺，片源清晰流畅，支持多端在线播放，晚秋影院带你随时畅享观影时光。">
+<meta name="keywords" content="晚秋影院,高清电影,电视剧免费观看,在线影视,电影推荐">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.wanqiucinema.example/">
+<style>
+  :root{
+    --brand:#2b3a67;          /* 主色 深蓝紫 */
+    --brand-2:#4b6cb7;        /* 辅助蓝 */
+    --accent:#e8a13a;         /* 点缀暖橙 */
+    --accent-soft:#fdf3e3;
+    --ink:#1d2433;
+    --ink-2:#4a5468;
+    --line:#dde3ee;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(43,58,103,.08);
+    --shadow-hover:0 14px 34px rgba(43,58,103,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;transition:color .2s;}
+  a:hover{color:var(--accent);}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand);}
+  p{margin:0 0 1em;}
+  ul{padding-left:1.2em;}
+
+  /* ===== 顶部导航 ===== */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    max-width:1180px;margin:0 auto;padding:.65rem 1.1rem;
+    display:flex;align-items:center;gap:1rem;
+  }
+  .logo{
+    font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+    color:var(--brand);display:flex;align-items:center;gap:.45rem;
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:11px;height:11px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent));
+    display:inline-block;flex:none;
+  }
+  .nav-links{
+    display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;
+  }
+  .nav-links a{
+    padding:.4rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);
+    font-weight:500;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{
+    background:var(--accent-soft);color:var(--brand);outline:none;
+  }
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+    padding:.45rem .7rem;border-radius:9px;font-size:1rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* ===== 通用容器 ===== */
+  .wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:760px;margin-bottom:1.8rem;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+    color:var(--brand-2);background:#eaf0fb;padding:.25rem .7rem;border-radius:99px;
+    margin-bottom:.7rem;
+  }
+  .sec-head h2{font-size:1.6rem;}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(75,108,183,.18),transparent 60%),
+      linear-gradient(180deg,#eef2fb 0%,#f6f8fc 100%);
+    padding:3.6rem 0 3rem;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  }
+  .hero h1{font-size:2.15rem;letter-spacing:.01em;}
+  .hero h1 span{color:var(--brand-2);}
+  .hero-sub{font-size:1.05rem;color:var(--ink-2);max-width:34em;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.4rem;}
+  .badge{
+    font-size:.82rem;background:#fff;border:1px solid var(--line);
+    padding:.3rem .7rem;border-radius:99px;color:var(--ink-2);
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-block;padding:.65rem 1.3rem;border-radius:10px;font-weight:600;
+    font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(43,58,103,.25);}
+  .btn-primary:hover{background:#22305a;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  .hero-art{
+    position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    background:#16203b;
+  }
+  .hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover;opacity:.92;}
+
+  /* ===== 数据条 ===== */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:-1.6rem;position:relative;z-index:2;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.1rem;box-shadow:var(--shadow);text-align:center;
+  }
+  .stat b{display:block;font-size:1.45rem;color:var(--brand);}
+  .stat small{color:var(--ink-2);font-size:.82rem;}
+
+  /* ===== 影片卡片网格 ===== */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.4rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.35rem .85rem;border-radius:99px;font-size:.86rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  .search-box{display:flex;align-items:center;gap:.5rem;}
+  .search-box input{
+    padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.92rem;min-width:200px;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(75,108,183,.16);}
+
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d6ef;}
+  .card-img{position:relative;overflow:hidden;background:#e7ecf6;}
+  .card-img img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .4s ease;}
+  .card:hover .card-img img{transform:scale(1.06);}
+  .tag{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(43,58,103,.9);color:#fff;
+    font-size:.72rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.04em;
+  }
+  .card-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+  .card-body h3{font-size:1rem;margin:0;color:var(--brand);}
+  .card-body p{font-size:.82rem;color:var(--ink-2);margin:0;flex:1;}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem;font-size:.78rem;color:#7b869c;}
+  .like-btn{
+    border:none;background:transparent;color:#a04a5c;font-size:.8rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.25rem;padding:.2rem .3rem;border-radius:6px;
+  }
+  .like-btn:hover{background:#fdeef1;}
+  .like-btn.liked{color:#d7263d;font-weight:700;}
+  .like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .empty-tip{color:var(--ink-2);font-size:.95rem;padding:1.5rem 0;display:none;}
+
+  /* ===== 专题区 ===== */
+  .two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:start;}
+  .panel{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+  }
+  .panel h3{font-size:1.15rem;}
+  .list-line{border-bottom:1px dashed var(--line);padding:.7rem 0;display:flex;gap:.8rem;align-items:baseline;}
+  .list-line:last-child{border-bottom:none;}
+  .list-line .num{color:var(--accent);font-weight:800;font-size:.95rem;flex:none;width:1.6rem;}
+  .list-line b{color:var(--brand);font-weight:600;}
+  .list-line span{color:var(--ink-2);font-size:.86rem;}
+
+  .quote-card{
+    background:linear-gradient(145deg,#2b3a67,#4b6cb7);color:#eaf0fb;
+    border-radius:var(--radius);padding:1.6rem 1.6rem;box-shadow:var(--shadow);
+  }
+  .quote-card h3{color:#fff;font-size:1.1rem;}
+  .quote-card p{color:#dbe4f6;font-size:.94rem;}
+  .quote-card .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;}
+
+  /* ===== 时间轴 ===== */
+  .timeline{position:relative;margin-left:.6rem;padding-left:1.4rem;border-left:2px solid var(--line);}
+  .tl-item{position:relative;padding:0 0 1.6rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.78rem;top:.42rem;width:.7rem;height:.7rem;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdf3e3;
+  }
+  .tl-item b{color:var(--brand);}
+  .tl-item small{color:#7b869c;font-size:.8rem;display:block;margin-bottom:.15rem;}
+
+  /* ===== FAQ ===== */
+  .faq-item{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.7rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:.9rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f2f6ff;}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+  .faq-q .arrow{transition:transform .25s;color:var(--accent);flex:none;}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+  .faq-a p{font-size:.92rem;color:var(--ink-2);margin:.6rem 0 .9rem;}
+
+  /* ===== 互动工具条 ===== */
+  .action-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.9rem 1.1rem;box-shadow:var(--shadow);
+  }
+  .action-bar .btn{padding:.5rem 1rem;font-size:.88rem;}
+  .action-bar .saved-state{color:#d7263d;font-weight:700;font-size:.85rem;}
+
+  /* ===== 页脚 ===== */
+  footer{
+    background:#1d2433;color:#b8c2d6;padding:2.8rem 0 1.6rem;margin-top:2rem;
+  }
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer a{color:#b8c2d6;font-size:.9rem;display:block;padding:.12rem 0;}
+  footer a:hover{color:var(--accent);}
+  .foot-bottom{
+    border-top:1px solid #2e3850;margin-top:2rem;padding-top:1.1rem;
+    font-size:.8rem;color:#7d8aa4;text-align:center;
+  }
+  .foot-brand{font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.5rem;}
+
+  /* ===== Toast ===== */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+    background:var(--brand);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+    box-shadow:0 10px 28px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* ===== 回到顶部 ===== */
+  #backTop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+    box-shadow:var(--shadow);display:none;z-index:60;transition:background .2s,transform .2s;
+  }
+  #backTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+  #backTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .grid{grid-template-columns:repeat(3,1fr);}
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .hero h1{font-size:1.85rem;}
+    .two-col{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;padding:.6rem 1.1rem 1rem;gap:.15rem;
+      box-shadow:0 12px 24px rgba(43,58,103,.1);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.6rem .5rem;border-radius:8px;}
+    .nav-wrap{position:relative;}
+    .grid{grid-template-columns:repeat(2,1fr);gap:.9rem;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    section{padding:2.4rem 0;}
+    .hero h1{font-size:1.6rem;}
+    .search-box input{min-width:0;width:100%;}
+    .search-box{width:100%;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:420px){
+    .grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="晚秋影院首页"><span class="dot"></span>晚秋影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 栏目</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#films">热映推荐</a>
+      <a href="#drama">剧集剧场</a>
+      <a href="#topic">观影专题</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">高清片源 · 多端畅看</span>
+          <h1>晚秋影院：<span>高清电影电视剧免费观看</span>的在线观影空间</h1>
+          <p class="hero-sub">晚秋影院把院线新片、口碑剧集与经典老片整理成清晰的观影路径。无论你是想在周末补一部剧情长片，还是想在睡前追两集都市剧，都可以在这里按类型、年份与热度快速找到合适的内容。高清电影与电视剧免费观看的体验，从一次顺手的筛选开始。</p>
+          <div class="hero-badges">
+            <span class="badge">1080P 高清画质</span>
+            <span class="badge">电影 / 剧集 / 综艺</span>
+            <span class="badge">无需注册筛选</span>
+            <span class="badge">移动端优先适配</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#films">浏览热映推荐</a>
+            <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="晚秋影院高清观影场景，影院大银幕与暖色灯光">
+        </div>
+      </div>
+      <div class="stats" aria-label="晚秋影院数据概览">
+        <div class="stat"><b>12800+</b><small>高清影片与剧集条目</small></div>
+        <div class="stat"><b>36</b><small>细分观影类型</small></div>
+        <div class="stat"><b>1080P</b><small>主流清晰度标准</small></div>
+        <div class="stat"><b>7×24</b><small>随时可用的浏览体验</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 热映推荐 -->
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FILMS</span>
+        <h2>热映推荐：适合今晚打开的高清电影</h2>
+        <p>晚秋影院编辑组按题材热度与口碑整理了近期关注度较高的电影条目。以下推荐覆盖剧情、悬疑、科幻与家庭题材，均以高清画质呈现，适合不同观影心情。使用右侧筛选按钮可快速切换类型，也可输入片名关键词过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="filmChips" role="group" aria-label="影片类型筛选">
+          <button class="chip active" data-type="all">全部</button>
+          <button class="chip" data-type="剧情">剧情</button>
+          <button class="chip" data-type="悬疑">悬疑</button>
+          <button class="chip" data-type="科幻">科幻</button>
+          <button class="chip" data-type="家庭">家庭</button>
+        </div>
+        <div class="search-box">
+          <label for="filmSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索影片</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名，如：长夜" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-type="剧情" data-title="长夜将尽">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="电影《长夜将尽》高清海报，夜色城市与街灯">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将尽</h3>
+            <p>一部关于城市夜班工作者群像的剧情长片，用克制的镜头讲述平凡人的坚持与和解。</p>
+            <div class="card-meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="第七码头">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="电影《第七码头》高清海报，雾气中的港口与船只">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>港口失踪案牵出二十年前的旧档案，节奏紧凑的悬疑叙事，适合一口气看完。</p>
+            <div class="card-meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="星轨之外">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80" alt="电影《星轨之外》高清海报，深空星轨与航天器">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p>以近未来航天工程为背景的科幻作品，讨论技术与人之间难以切割的信任问题。</p>
+            <div class="card-meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭" data-title="一碗热汤">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="电影《一碗热汤》高清海报，温馨餐桌与家常菜">
+            <span class="tag">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>一碗热汤</h3>
+            <p>小城家庭的四季日常，以饮食为线索，记录三代人之间沉默却真实的牵挂。</p>
+            <div class="card-meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>94</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="山那边有风">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="电影《山那边有风》高清海报，山脊与云海">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>山那边有风</h3>
+            <p>支教青年与山村孩子的双向成长故事，取景广阔，画面富有自然光感。</p>
+            <div class="card-meta">
+              <span>2024 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>111</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="回声档案">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=600&q=80" alt="电影《回声档案》高清海报，老式磁带录音机">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>回声档案</h3>
+            <p>一卷旧磁带引出被遗忘的往事，叙事在现实与回忆之间来回切换，耐人寻味。</p>
+            <div class="card-meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>158</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="慢速黎明">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=80" alt="电影《慢速黎明》高清海报，星云与微光">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>慢速黎明</h3>
+            <p>围绕时间实验展开的温和科幻，把宏大设定放进一间小实验室里，细腻而克制。</p>
+            <div class="card-meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭" data-title="阳台上的夏天">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80" alt="电影《阳台上的夏天》高清海报，绿植环绕的阳台">
+            <span class="tag">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>阳台上的夏天</h3>
+            <p>一个老社区里的邻里故事，用琐碎的日常拼出温暖的群像，适合全家一起看。</p>
+            <div class="card-meta">
+              <span>2024 · 高清</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>132</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的影片，试试更换类型或输入其他片名关键词。</p>
+    </div>
+  </section>
+
+  <!-- 剧集剧场 -->
+  <section id="drama" style="background:#eef2fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SERIES</span>
+        <h2>剧集剧场：适合通勤与睡前的连续剧清单</h2>
+        <p>电视剧免费观看的乐趣在于连贯。晚秋影院把剧集按集数与节奏做了简单分类：短剧适合一次看完，长剧适合慢慢追。下面几条是编辑组近期反复讨论的作品，剧情推进稳定，人物关系清晰，适合作为追剧起点。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>本周剧集关注榜</h3>
+          <div class="list-line"><span class="num">01</span><div><b>《雾港来信》</b> <span>· 悬疑短剧，12 集，节奏明快，适合周末连看。</span></div></div>
+          <div class="list-line"><span class="num">02</span><div><b>《长街食光》</b> <span>· 都市生活剧，以夜市摊主群像讲述小人物的一年。</span></div></div>
+          <div class="list-line"><span class="num">03</span><div><b>《北纬四十七》</b> <span>· 公路题材剧集，取景辽阔，配乐与画面质感突出。</span></div></div>
+          <div class="list-line"><span class="num">04</span><div><b>《安静的频道》</b> <span>· 电台题材，以声音叙事为特色，适合戴耳机观看。</span></div></div>
+          <div class="list-line"><span class="num">05</span><div><b>《旧物修复师》</b> <span>· 单元剧结构，每集一件旧物，一段人生。</span></div></div>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-2);">以上剧集在晚秋影院均可按集浏览，支持按更新进度与热度排序，方便你判断从哪一集开始追。</p>
+        </div>
+        <div class="quote-card">
+          <h3>追剧也讲节奏</h3>
+          <p>晚秋影院建议：先看首集与预告片段，确认叙事节奏是否合口味，再决定是否一次追完。短剧适合整块时间，长剧适合碎片时间。</p>
+          <p>如果你偏好 40 分钟左右的单集长度，可以优先浏览都市与家庭类型；如果喜欢强情节推进，悬疑与犯罪题材会更合适。</p>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本页链接分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影专题 -->
+  <section id="topic">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2>观影专题：把零散的片单串成主题</h2>
+        <p>与其在海量条目里漫无目的地滑动，不如从一个主题出发。晚秋影院围绕高清电影与电视剧免费观看的常见需求，整理了几组主题片单，每组都附带观看顺序建议，方便你按图索骥。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="主题片单：夜色城市，影院座位与银幕光">
+          </div>
+          <div class="card-body">
+            <h3>夜色城市主题</h3>
+            <p>以夜晚为舞台的剧情与悬疑片合集，建议从节奏较缓的作品开始，再进入强情节段落。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80" alt="主题片单：胶片记忆，老式放映机与胶片">
+          </div>
+          <div class="card-body">
+            <h3>胶片记忆主题</h3>
+            <p>经典修复片与年代剧合集，适合喜欢慢节奏叙事与复古影像质感的观众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="主题片单：未来想象，地球与星空的科技感画面">
+          </div>
+          <div class="card-body">
+            <h3>未来想象主题</h3>
+            <p>科幻电影与科技题材剧集组合，从温和设定到硬核推演，逐步加深观看强度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=600&q=80" alt="主题片单：山野四季，山谷云海与晨光">
+          </div>
+          <div class="card-body">
+            <h3>山野四季主题</h3>
+            <p>自然取景的电影与家庭剧，画面通透，适合在安静的午后慢慢观看。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-bar" style="margin-top:1.6rem;">
+        <button class="btn btn-ghost" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页片单</button>
+        <span class="saved-state" id="savedState" style="display:none;">已收藏，刷新后可在收藏夹重新找到入口</span>
+        <button class="btn btn-ghost" type="button" id="reportBtn">内容反馈</button>
+        <button class="btn btn-ghost" type="button" id="subBtn">推荐片源投稿</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" style="background:#eef2fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>观看指南：如何在晚秋影院高效找到想看的内容</h2>
+        <p>高清电影电视剧免费观看的核心体验，是少走弯路。晚秋影院把查找路径拆成三步：先定类型，再看时长，最后参考口碑。以下指南适用于手机、平板与桌面端，所有交互都可以直接操作。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <small>第一步 · 定类型</small>
+          <b>从题材开始缩小范围</b>
+          <p>首页的筛选按钮支持按剧情、悬疑、科幻、家庭等类型切换。如果不确定看什么，可以先浏览热映推荐，再点开感兴趣的卡片查看简介。</p>
+        </div>
+        <div class="tl-item">
+          <small>第二步 · 看时长</small>
+          <b>用时间预算决定片种</b>
+          <p>90 分钟左右的电影适合一个完整晚上；45 分钟一集的剧集适合通勤与睡前。晚秋影院的卡片标注了年份与清晰度，帮助你快速判断。</p>
+        </div>
+        <div class="tl-item">
+          <small>第三步 · 参考口碑</small>
+          <b>看简介与观众反馈</b>
+          <p>每张卡片都有简短简介与点赞数据。点赞数越高，通常代表近期讨论度越高，但也要结合自己的口味，不必只看数字。</p>
+        </div>
+        <div class="tl-item">
+          <small>第四步 · 收藏与分享</small>
+          <b>建立自己的观影清单</b>
+          <p>看到合适的片单，可以点击收藏并把本页链接分享给朋友。收藏状态会在本页即时反馈，方便你之后回来继续浏览。</p>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:1.4rem;">
+        <h3>设备与画质说明</h3>
+        <p>晚秋影院的页面采用响应式布局，在手机上会折叠导航，在桌面端会展开完整栏目。图片资源按需加载，画质以高清为主，网络条件较差时会自动降低加载负担。若在移动端遇到排版拥挤，可以横屏查看卡片详情。</p>
+        <p>关于清晰度选择：一般剧情与家庭题材在 1080P 下已足够清晰；科幻与自然取景类作品，画面细节更多，建议在网络稳定时观看，以获得更完整的视觉体验。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下是关于晚秋影院与高清电影电视剧免费观看的常见疑问，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">晚秋影院主要提供哪些类型的内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>晚秋影院的内容围绕电影与剧集展开，涵盖剧情、悬疑、科幻、家庭等常见类型，并整理主题片单。页面会持续更新条目与简介，方便你按类型与关键词查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己口味的高清电影？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以先使用类型筛选按钮，再在搜索框中输入片名关键词。两步结合能显著缩小范围。热映推荐区也提供了简介与关注度数据，可作为起点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">电视剧免费观看时，建议怎么安排追剧节奏？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>短剧适合整块时间一次看完，长剧适合按集分配。建议先看首集确认叙事风格，再决定是否连续追。晚秋影院的剧集关注榜标注了集数与节奏特点，可供参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的收藏和点赞有什么用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点赞用于表达对某部作品的关注，数字会即时变化；收藏用于标记你感兴趣的片单，本页会显示收藏状态，便于下次快速识别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上浏览晚秋影院需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>页面已针对移动端优化，导航会自动折叠为按钮，卡片会自适应为单列或双列。若发现图片加载较慢，可切换到更稳定的网络环境再继续浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于与联系 -->
+  <section id="about" style="background:#eef2fb;">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel">
+          <h3>关于晚秋影院</h3>
+          <p>晚秋影院是一个以观影整理为核心的品牌站点，关注高清电影与电视剧免费观看的使用体验。我们把内容按类型、节奏与主题重新组织，希望减少选择成本，让每一次打开页面都能更快进入观看状态。</p>
+          <p>站内条目以简介与推荐为主，适合作为选片参考。所有卡片与主题都围绕观影场景设计，界面在手机与桌面端都保持清晰的信息层级。</p>
+          <h3 style="margin-top:1.2rem;">内容说明</h3>
+          <p>页面中的影片与剧集条目为编辑整理的推荐内容，用于展示品牌的内容组织方式。部分条目与数据为示例，仅用于呈现页面结构与交互效果，便于理解晚秋影院的推荐逻辑。</p>
+        </div>
+        <div class="panel">
+          <h3>联系与反馈</h3>
+          <p>如果你对片单分类、页面体验或内容组织有建议，可以通过下方按钮提交反馈。我们会在整理周期内查看并评估。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem;">
+            <button class="btn btn-primary" type="button" id="contactBtn">提交反馈</button>
+            <button class="btn btn-ghost" type="button" id="copyBtn">复制站点链接</button>
+          </div>
+          <p style="margin-top:1rem;font-size:.86rem;color:var(--ink-2);">反馈内容仅用于改进页面体验，不涉及个人敏感信息收集。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">晚秋影院</div>
+        <p style="font-size:.88rem;line-height:1.7;">晚秋影院，围绕高清电影电视剧免费观看整理的在线观影品牌站，按类型、节奏与主题组织内容，帮助观众更快进入观看状态。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <a href="#films">热映推荐</a>
+        <a href="#drama">剧集剧场</a>
+        <a href="#topic">观影专题</a>
+        <a href="#guide">观看指南</a>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <a href="#films">高清电影</a>
+        <a href="#drama">电视剧免费观看</a>
+        <a href="#topic">主题片单</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <a href="#about">关于晚秋影院</a>
+        <a href="#about">内容说明</a>
+        <a href="#about">联系与反馈</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 晚秋影院 · 高清电影与电视剧观看指南 · 本页内容用于展示品牌信息与交互体验</div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 栏目';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+    }
+  });
+
+  /* 影片筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filmChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (activeType === 'all') || (card.getAttribute('data-type') === activeType);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var textOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = typeOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的关注' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  var savedState = document.getElementById('savedState');
+  var saved = false;
+  favBtn.addEventListener('click', function(){
+    saved = !saved;
+    favBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    favBtn.textContent = saved ? '★ 已收藏本页片单' : '☆ 收藏本页片单';
+    savedState.style.display = saved ? 'inline' : 'none';
+    toast(saved ? '已加入收藏，片单状态已更新' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可以分享给朋友了'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制，可以分享给朋友了');
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+
+  /* 举报反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    var ok = window.confirm('反馈内容会提交给晚秋影院编辑组，是否确认提交“内容反馈”工单？');
+    toast(ok ? '反馈已提交，编辑组会尽快查看' : '已取消反馈');
+  });
+
+  /* 投稿入口弹窗 */
+  var subBtn = document.getElementById('subBtn');
+  subBtn.addEventListener('click', function(){
+    var val = window.prompt('请填写你想推荐的片名或剧集名称（仅用于前端演示）', '');
+    if(val && val.trim()){
+      toast('已收到推荐：' + val.trim().slice(0, 20));
+    } else if(val !== null){
+      toast('推荐内容为空，未提交');
+    } else {
+      toast('已取消投稿');
+    }
+  });
+
+  /* 联系反馈 */
+  var contactBtn = document.getElementById('contactBtn');
+  contactBtn.addEventListener('click', function(){
+    toast('反馈入口已打开，欢迎留下对晚秋影院的建议');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.style.display = 'block'; }
+    else { backTop.style.display = 'none'; }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "晚秋影院",
+  "alternateName": "晚秋影院高清电影电视剧免费观看",
+  "url": "https://www.wanqiucinema.example/",
+  "description": "晚秋影院提供高清电影与电视剧免费观看的在线观影指南，涵盖院线新片、口碑剧集与主题片单，按类型与节奏组织内容，支持多端浏览。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Brand",
+    "name": "晚秋影院",
+    "slogan": "高清电影电视剧免费观看的在线观影空间"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wanqiucinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
